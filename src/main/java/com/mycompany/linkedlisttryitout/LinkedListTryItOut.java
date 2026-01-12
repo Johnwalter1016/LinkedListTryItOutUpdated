@@ -6,30 +6,34 @@ public class LinkedListTryItOut {
 
     public static void main(String[] args) {
 
-        // Create a LinkedList
-        LinkedList<String> books = new LinkedList<>();
+        // Step 1: Create a LinkedList of fruits
+        LinkedList<String> fruits = new LinkedList<>();
 
-        // Add elements to the list
-        books.add("Harry Potter");
-        books.add("The Hobbit");
-        books.add("Sherlock Holmes");
+        // Step 2: Add elements to the list
+        fruits.add("apple");
+        fruits.add("banana");
+        fruits.add("cherry");
 
-        // addFirst(): Add element at the beginning
-        books.addFirst("True Crime");
+        // Step 3: Print the original list
+        System.out.println("Original list: " + fruits);
 
-        // Display the LinkedList
-        System.out.println("Books in the list: " + books);
+        // Step 4: Add "orange" to the beginning of the list
+        fruits.addFirst("orange");
 
-        // get(): Get element by index
-        System.out.println("Book at index 1: " + books.get(1));
+        // Step 5: Print the list after adding "orange"
+        System.out.println("After adding orange: " + fruits);
 
-        // remove(): Remove an element
-        books.remove("The Hobbit");
+        // Step 6: Remove an element (remove item at index 2)
+        fruits.remove(2);
 
-        // Display list after removal
-        System.out.println("After removing The Hobbit: " + books);
+        // Step 7: Print the list after removal
+        System.out.println("After removing element at index 2: " + fruits);
 
-        // size(): Get the size of the LinkedList
-        System.out.println("Number of books: " + books.size());
+        // Step 8: Get an element at a specific index
+        String fruitAtIndex1 = fruits.get(1);
+        System.out.println("Element at index 1: " + fruitAtIndex1);
+
+        // Step 9: Print the size of the list
+        System.out.println("Size of the list: " + fruits.size());
     }
 }
